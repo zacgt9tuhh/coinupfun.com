@@ -1,0 +1,19 @@
+{
+    "name": "Coin Up Lightning Demo| Login & Real Money AU",
+    "short_name": "Coin Up: Lightning",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Coin Up Lightning explained | Learn login access, real money play & legal status in Australia. Discover features and start now!",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
